@@ -3,7 +3,7 @@
 **Hybrid Ensemble Model (XGBoost + LSTM) with SHAP Explainability**
 
 **Status:** In Progress (March 2026)  
-**Expected Completion:** End of March 2026
+**Expected Completion:** End of April 2026
 
 ### Goal
 Predict terrain instability (landslide risk) using 4.8M hourly sensor samples across 120 high-risk terrain cells for safety-critical geotechnical applications.
@@ -18,7 +18,7 @@ Predict terrain instability (landslide risk) using 4.8M hourly sensor samples ac
 - Model comparison (LSTM vs XGBoost) done
 - SHAP explainability framework ready
 
-### Next Steps (this week)
+### Next Steps
 - Upload Jupyter notebook with full code + results
 - Add SHAP plots and visualizations
 - Push final hybrid ensemble code
